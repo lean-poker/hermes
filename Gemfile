@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 ruby "3.1.3"
 
-gem "debug", "~> 1.11"
+gem "debug", "~> 1.12"
 gem "dotenv"
 gem "honeybadger", "~> 6.10"
 gem "json"
